@@ -35,8 +35,6 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 | Project | What it is | Stack |
 |---|---|---|
 | **[nombre-del-proyecto](URL)** | Notification microservice with auditing, JWT-secured endpoints and versioned migrations. Runs with a single `docker compose up`. | Spring Boot 3 · MySQL · Flyway · Envers · Docker |
-| **[nombre-del-proyecto](URL)** | Business domain service exposing a REST API, covered by unit and slice tests. | Spring Boot 3 · JPA · JUnit 5 · Mockito |
-| **[encuesta-delivery](https://github.com/raze-20/encuesta-delivery)** | Delivery survey app, deployed on Vercel. | TypeScript |
 
 ---
 
@@ -44,7 +42,7 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 
 - Deepening testing strategy in Spring Boot — from unit tests toward full integration testing with Testcontainers
 - Studying distributed systems patterns: service communication, resilience, observability
-- Learning English (B2 → C1)
+- Learning English — daily listening and active study
 
 ---
 
