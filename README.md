@@ -34,7 +34,7 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Notifications](github.com/raze-20/notifications)** | Notification microservice with auditing, JWT-secured endpoints and versioned migrations. Runs with a single `docker compose up`. | Spring Boot 3 · MySQL · Flyway · Envers · Docker |
+| **([github.com/raze-20/notifications](https://github.com/raze-20/notification)** | Notification microservice with auditing, JWT-secured endpoints and versioned migrations. Runs with a single `docker compose up`. | Spring Boot 3 · MySQL · Flyway · Envers · Docker |
 
 ---
 
