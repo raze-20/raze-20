@@ -24,7 +24,7 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 
 **Testing** — JUnit 5 · Mockito · `@WebMvcTest` · `@DataJpaTest`
 
-**Tooling** — Docker · Git (Conventional Commits) · Linux · Postman · IntelliJ IDEA
+**Tooling** — Docker · Git (Conventional Commits) · Linux · Postman · Visual Studio Code · IntelliJ IDEA
 
 **Also worked with** — Angular · TypeScript · Python · Django
 
@@ -34,7 +34,7 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[nombre-del-proyecto](URL)** | Notification microservice with auditing, JWT-secured endpoints and versioned migrations. Runs with a single `docker compose up`. | Spring Boot 3 · MySQL · Flyway · Envers · Docker |
+| **[Notifications](github.com/raze-20/notifications)** | Notification microservice with auditing, JWT-secured endpoints and versioned migrations. Runs with a single `docker compose up`. | Spring Boot 3 · MySQL · Flyway · Envers · Docker |
 
 ---
 
@@ -48,4 +48,4 @@ audit trails, and API integration with an Angular frontend through a BFF gateway
 
 ## Contact
 
-[LinkedIn](URL) · [Email](mailto:tu@correo.com) · [CV](URL)
+[LinkedIn](https://www.linkedin.com/in/armando-lucio-bautista/) · [Email](mailto:raze.armando20@gmail.com.com)
